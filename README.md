@@ -1,16 +1,25 @@
-# calculator
+# Calculator 🧮
 
-A new Flutter project.
+Welcome to the Calculator project!  
+This repository contains my first Flutter project: a simple calculator application designed to perform basic arithmetic operations with a clean and user-friendly interface.
 
-## Getting Started
+## Features ✨
 
-This project is a starting point for a Flutter application.
+- Addition, subtraction, multiplication, and division operations
+- Responsive and intuitive UI
+- Real-time calculation as you input numbers and operators
+- Clear and reset functions
 
-A few resources to get you started if this is your first Flutter project:
+## Screenshots 📸
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+All the screenshots and demo video are shared in the Google Drive link below:  
+[Click here](PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Technologies Used 🛠️
+
+- [Flutter](https://flutter.dev/) (UI toolkit for building cross-platform apps)
+- [Dart](https://dart.dev/) (Programming language for Flutter)
+
+---
+
+<p align="left" style="font-size:small"><i>[public version of <code>flutter_projects/calculator</code>]</i></p>
